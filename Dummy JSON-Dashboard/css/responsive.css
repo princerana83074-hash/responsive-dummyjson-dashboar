@@ -1,0 +1,272 @@
+/* ===============================
+   Responsive Styles
+   Mobile: 320px-767px
+   Large Mobile: 768px-991px
+   Tablet: 992px-1199px
+   Desktop: 1200px+
+   =============================== */
+
+/* ===============================
+   Tablet (992px - 1199px)
+   =============================== */
+@media screen and (max-width: 1199px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .hero {
+        min-height: 350px;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* ===============================
+   Large Mobile (768px - 991px)
+   =============================== */
+@media screen and (max-width: 991px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .data-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .controls-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero {
+        min-height: 320px;
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-description {
+        font-size: 1.125rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .btn {
+        text-align: center;
+    }
+}
+
+/* ===============================
+   Mobile (320px - 767px)
+   =============================== */
+@media screen and (max-width: 767px) {
+    :root {
+        --spacing-xl: 2rem;
+        --spacing-lg: 1.5rem;
+    }
+    
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    /* Navigation */
+    .nav-container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--white);
+        width: 100%;
+        text-align: center;
+        transition: left 0.3s ease;
+        box-shadow: var(--shadow-lg);
+        padding: var(--spacing-md) 0;
+        gap: 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-menu li {
+        width: 100%;
+    }
+    
+    .nav-link {
+        display: block;
+        padding: 1rem;
+        width: 100%;
+    }
+    
+    .nav-link.active::after {
+        display: none;
+    }
+    
+    .theme-toggle {
+        margin: var(--spacing-sm) auto 0;
+    }
+    
+    /* Hero Section */
+    .hero {
+        min-height: 280px;
+        padding: var(--spacing-md) 0;
+    }
+    
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    /* Dashboard Grid */
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .dashboard-card {
+        padding: var(--spacing-md);
+    }
+    
+    .card-icon {
+        font-size: 2.5rem;
+    }
+    
+    /* Data Grid */
+    .data-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    /* Controls */
+    .controls-section {
+        padding: var(--spacing-md) 0;
+    }
+    
+    .controls-grid {
+        gap: var(--spacing-sm);
+    }
+    
+    /* Page Header */
+    .page-header {
+        padding: var(--spacing-md) 0;
+    }
+    
+    .page-title {
+        font-size: 1.75rem;
+    }
+    
+    .page-description {
+        font-size: 1rem;
+    }
+    
+    /* Sections */
+    .dashboard-section,
+    .data-section {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: var(--spacing-md) 0;
+    }
+    
+    .footer-content p {
+        font-size: 0.875rem;
+    }
+    
+    /* Back to Top */
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 1.25rem;
+    }
+    
+    /* Cards */
+    .data-card {
+        padding: var(--spacing-sm);
+    }
+    
+    .data-card-title {
+        font-size: 1.125rem;
+    }
+    
+    .info-row {
+        font-size: 0.875rem;
+    }
+    
+    .user-card-image {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .quote-text {
+        font-size: 1rem;
+    }
+}
+
+/* ===============================
+   Extra Small Mobile (320px - 480px)
+   =============================== */
+@media screen and (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+    
+    .logo {
+        font-size: 1.25rem;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.938rem;
+    }
+    
+    .data-card-image {
+        height: 180px;
+    }
+}
+
+/* ===============================
+   Print Styles
+   =============================== */
+@media print {
+    .navbar,
+    .hamburger,
+    .back-to-top,
+    .controls-section,
+    .footer {
+        display: none;
+    }
+    
+    .hero,
+    .page-header {
+        margin-top: 0;
+    }
+    
+    body {
+        background-color: white;
+    }
+}

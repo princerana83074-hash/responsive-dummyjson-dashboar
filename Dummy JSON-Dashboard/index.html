@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DummyJSON Dashboard - Learn API integration with HTML, CSS, and JavaScript">
+    <title>My Website Go - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">GoGOGo</a>
+            </div>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="users.html" class="nav-link">Users</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="carts.html" class="nav-link">Carts</a></li>
+                <li><a href="quotes.html" class="nav-link">Quotes</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">GoGOGo</h1>
+                <p class="hero-description">
+                    Master API integration with HTML, CSS, and JavaScript. Explore real-world data from GoGOGo API with interactive features including search, filter, and sort capabilities.
+                </p>
+                <div class="cta-buttons">
+                    <a href="users.html" class="btn btn-primary">Explore Users</a>
+                    <a href="products.html" class="btn btn-secondary">View Products</a>
+                    <a href="carts.html" class="btn btn-secondary">Check Carts</a>
+                    <a href="quotes.html" class="btn btn-secondary">Read Quotes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Cards Section -->
+    <section class="dashboard-section">
+        <div class="container">
+            <h2 class="section-title">GoGOGo Navigation</h2>
+            <div class="dashboard-grid">
+                <a href="users.html" class="dashboard-card">
+                    <div class="card-icon">👥</div>
+                    <h3 class="card-title">Users</h3>
+                    <p class="card-description">Browse user profiles with search and filter options</p>
+                    <span class="card-arrow">→</span>
+                </a>
+                <a href="products.html" class="dashboard-card">
+                    <div class="card-icon">🛍️</div>
+                    <h3 class="card-title">Products</h3>
+                    <p class="card-description">Explore products with category filters and price sorting</p>
+                    <span class="card-arrow">→</span>
+                </a>
+                <a href="carts.html" class="dashboard-card">
+                    <div class="card-icon">🛒</div>
+                    <h3 class="card-title">Carts</h3>
+                    <p class="card-description">View shopping carts with detailed pricing information</p>
+                    <span class="card-arrow">→</span>
+                </a>
+                <a href="quotes.html" class="dashboard-card">
+                    <div class="card-icon">💬</div>
+                    <h3 class="card-title">Quotes</h3>
+                    <p class="card-description">Discover inspirational quotes from various authors</p>
+                    <span class="card-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 kurosaki3um . Built with HTML, CSS, and JavaScript.</p>
+                <p>Data powered by <a href="https://dummyjson.com" target="_blank" rel="noopener noreferrer">GoGOGo API</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top" title="Back to top">
+        ↑
+    </button>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

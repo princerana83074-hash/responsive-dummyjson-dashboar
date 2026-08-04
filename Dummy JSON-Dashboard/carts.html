@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse shopping carts from DummyJSON API">
+    <title>Carts - GoGOGo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">GoGOGo</a>
+            </div>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="users.html" class="nav-link">Users</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="carts.html" class="nav-link active">Carts</a></li>
+                <li><a href="quotes.html" class="nav-link">Quotes</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Shopping Carts</h1>
+            <p class="page-description">View all shopping carts with pricing details</p>
+        </div>
+    </section>
+
+    <!-- Controls Section -->
+    <section class="controls-section">
+        <div class="container">
+            <div class="controls-grid">
+                <div class="control-group">
+                    <label for="cart-search" class="control-label">Search by User ID</label>
+                    <input type="text" id="cart-search" class="search-input" placeholder="Enter user ID..." aria-label="Search carts by user ID">
+                </div>
+                <div class="control-group">
+                    <label for="price-sort" class="control-label">Sort by Total Price</label>
+                    <select id="price-sort" class="sort-select" aria-label="Sort carts by price">
+                        <option value="">Default</option>
+                        <option value="low-to-high">Lowest Price</option>
+                        <option value="high-to-low">Highest Price</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carts Grid -->
+    <section class="data-section">
+        <div class="container">
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Loading carts...</p>
+            </div>
+            <div id="error" class="error-message" style="display: none;"></div>
+            <div id="no-data" class="no-data" style="display: none;">
+                <p>No carts found matching your criteria</p>
+            </div>
+            <div id="carts-grid" class="data-grid"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 kurosaki3um. Built with HTML, CSS, and JavaScript.</p>
+                <p>Data powered by <a href="https://dummyjson.com" target="_blank" rel="noopener noreferrer">GoGOGo API</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top" title="Back to top">
+        ↑
+    </button>
+
+    <script src="js/carts.js"></script>
+</body>
+</html>

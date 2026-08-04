@@ -1,0 +1,233 @@
+/* ===============================
+   Dashboard Cards (Home Page)
+   =============================== */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.dashboard-card {
+    background-color: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    text-decoration: none;
+    color: var(--dark-gray);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-blue), var(--primary-light));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.dashboard-card:hover::before {
+    transform: scaleX(1);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--primary-blue);
+}
+
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-sm);
+}
+
+.card-description {
+    font-size: 0.938rem;
+    color: var(--text-gray);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+}
+
+.card-arrow {
+    font-size: 1.5rem;
+    color: var(--primary-blue);
+    transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover .card-arrow {
+    transform: translateX(5px);
+}
+
+/* ===============================
+   Data Cards (Users, Products, etc.)
+   =============================== */
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.data-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: var(--shadow-sm);
+}
+
+.data-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.data-card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+    background-color: var(--light-gray);
+}
+
+.data-card-title {
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--dark-gray);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.4;
+}
+
+.data-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.938rem;
+    padding: var(--spacing-xs) 0;
+}
+
+.info-label {
+    font-weight: var(--font-weight-medium);
+    color: var(--text-gray);
+}
+
+.info-value {
+    font-weight: var(--font-weight-medium);
+    color: var(--dark-gray);
+}
+
+.info-value.price {
+    color: var(--primary-blue);
+    font-weight: var(--font-weight-bold);
+    font-size: 1.125rem;
+}
+
+.info-value.rating {
+    color: var(--warning);
+}
+
+/* User Cards Specific */
+.user-card-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto var(--spacing-md);
+    border: 4px solid var(--secondary-blue);
+    display: block;
+}
+
+/* Product Cards Specific */
+.product-badge {
+    display: inline-block;
+    background-color: var(--secondary-blue);
+    color: var(--primary-blue);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.813rem;
+    font-weight: var(--font-weight-medium);
+    margin-top: var(--spacing-xs);
+}
+
+/* Cart Cards Specific */
+.cart-summary {
+    background-color: var(--secondary-blue);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-top: var(--spacing-sm);
+}
+
+.cart-summary .info-row {
+    border-bottom: 1px solid var(--border-color);
+    padding: var(--spacing-xs) 0;
+}
+
+.cart-summary .info-row:last-child {
+    border-bottom: none;
+    padding-top: var(--spacing-sm);
+    margin-top: var(--spacing-xs);
+}
+
+.cart-summary .info-row:last-child .info-value {
+    font-size: 1.25rem;
+    color: var(--success);
+}
+
+/* Quote Cards Specific */
+.quote-card {
+    background: linear-gradient(135deg, var(--secondary-blue) 0%, var(--bg-card) 100%);
+    border-left: 4px solid var(--primary-blue);
+    padding: var(--spacing-lg);
+}
+
+.quote-text {
+    font-size: 1.125rem;
+    font-style: italic;
+    color: var(--dark-gray);
+    line-height: 1.8;
+    margin-bottom: var(--spacing-md);
+    position: relative;
+}
+
+.quote-text::before {
+    content: '\201C';
+    font-size: 3rem;
+    color: var(--primary-blue);
+    opacity: 0.3;
+    position: absolute;
+    top: -10px;
+    left: -10px;
+}
+
+.quote-author {
+    font-size: 1rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-blue);
+    text-align: right;
+}
+
+.quote-author::before {
+    content: '\2014\00A0';
+}

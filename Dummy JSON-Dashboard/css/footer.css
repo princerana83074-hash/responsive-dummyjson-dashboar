@@ -1,0 +1,36 @@
+/* ===============================
+   Footer Styles
+   =============================== */
+.footer {
+    background-color: var(--dark-gray);
+    color: var(--white);
+    padding: var(--spacing-lg) 0;
+    margin-top: var(--spacing-xl);
+    border-top: 4px solid var(--primary-blue);
+}
+
+body.dark-mode .footer {
+    background-color: #0a0a0a;
+    border-top-color: var(--primary-blue);
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content p {
+    margin: var(--spacing-xs) 0;
+    font-size: 0.938rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-content a {
+    color: var(--primary-light);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-content a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}

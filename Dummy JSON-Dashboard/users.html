@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse users from DummyJSON API with search and filter">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="version" content="20260729-1">
+    <title>Users - DummyJSON Dashboard</title>
+    <link rel="stylesheet" href="css/style.css?v=20260729-1">
+    <link rel="stylesheet" href="css/navbar.css?v=20260729-1">
+    <link rel="stylesheet" href="css/footer.css?v=20260729-1">
+    <link rel="stylesheet" href="css/cards.css?v=20260729-1">
+    <link rel="stylesheet" href="css/responsive.css?v=20260729-1">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">GoGOGo</a>
+            </div>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="users.html" class="nav-link active">Users</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="carts.html" class="nav-link">Carts</a></li>
+                <li><a href="quotes.html" class="nav-link">Quotes</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Users Directory</h1>
+            <p class="page-description">Browse and search through user profiles</p>
+        </div>
+    </section>
+
+    <!-- Controls Section -->
+    <section class="controls-section">
+        <div class="container">
+            <div class="controls-grid">
+                <div class="control-group">
+                    <label for="user-search" class="control-label">Search Users</label>
+                    <input type="text" id="user-search" class="search-input" placeholder="Search by name..." aria-label="Search users by name">
+                </div>
+                <div class="control-group">
+                    <label for="gender-filter" class="control-label">Filter by Gender</label>
+                    <select id="gender-filter" class="filter-select" aria-label="Filter users by gender">
+                        <option value="all">All</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="name-sort" class="control-label">Sort by Name</label>
+                    <select id="name-sort" class="sort-select" aria-label="Sort users by name">
+                        <option value="">Default</option>
+                        <option value="asc">Name A-Z</option>
+                        <option value="desc">Name Z-A</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Users Grid -->
+    <section class="data-section">
+        <div class="container">
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Loading users...</p>
+            </div>
+            <div id="error" class="error-message" style="display: none;"></div>
+            <div id="no-data" class="no-data" style="display: none;">
+                <p>No users found matching your criteria</p>
+            </div>
+            <div id="users-grid" class="data-grid"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 kurosaki3um . Built with HTML, CSS, and JavaScript.</p>
+                <p>Data powered by <a href="https://dummyjson.com" target="_blank" rel="noopener noreferrer">GoGOGo API</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top" title="Back to top">
+        ↑
+    </button>
+
+    <script src="js/users.js?v=20260729-1"></script>
+</body>
+</html>
